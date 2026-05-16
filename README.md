@@ -1,10 +1,10 @@
-# 🫀 Kalp Hastalığı Tahmin Sistemi
+#  Kalp Hastalığı Tahmin Sistemi
 
 Makine öğrenmesi algoritmaları kullanarak Cleveland Heart Disease veri seti üzerinde kalp hastalığı riski tahmin eden interaktif bir Streamlit uygulaması.
 
 ---
 
-## 📋 İçindekiler
+##  İçindekiler
 
 - [Proje Hakkında](#-proje-hakkında)
 - [Özellikler](#-özellikler)
@@ -15,13 +15,13 @@ Makine öğrenmesi algoritmaları kullanarak Cleveland Heart Disease veri seti �
 
 ---
 
-## 🔬 Proje Hakkında
+##  Proje Hakkında
 
 Bu proje, Cleveland Heart Disease veri seti üzerinde üç farklı makine öğrenmesi modeli eğiterek kalp hastalığı riskini tahmin etmektedir. Kullanıcılar hasta bilgilerini girerek anlık tahmin alabilir; aynı zamanda model performanslarını ve özellik önem analizlerini interaktif grafiklerle inceleyebilir.
 
 ---
 
-## ✨ Özellikler
+##  Özellikler
 
 - **Veri Ön İşleme** — IQR tabanlı aykırı değer temizleme ve Min-Max normalizasyon
 - **Özellik Seçimi** — ANOVA F-Test, Mutual Information, Random Forest ve RFE yöntemlerini birleştiren oylama sistemi
@@ -33,7 +33,7 @@ Bu proje, Cleveland Heart Disease veri seti üzerinde üç farklı makine öğre
 
 ---
 
-## 🛠 Kullanılan Teknolojiler
+##  Kullanılan Teknolojiler
 
 | Kategori | Kütüphane |
 |----------|-----------|
@@ -52,7 +52,7 @@ Bu proje, Cleveland Heart Disease veri seti üzerinde üç farklı makine öğre
 
 
 
-## 🗂 Veri Seti
+##  Veri Seti
 
 **Cleveland Heart Disease Dataset** — UCI Machine Learning Repository
 
@@ -77,7 +77,7 @@ Bu proje, Cleveland Heart Disease veri seti üzerinde üç farklı makine öğre
 
 ---
 
-## 🤖 Modeller
+##  Modeller
 
 | Model | Açıklama |
 |-------|----------|
@@ -89,21 +89,21 @@ Tüm modeller `%80 eğitim / %20 test` stratifiye ayrımı ile eğitilir.
 
 ---
 
-## 🗃 Uygulama Sekmeleri
+##  Uygulama Sekmeleri
 
-### 📊 Veri Seti
+### Veri Seti
 Ham veri önizlemesi, istatistiksel özet, hedef değişken dağılımı (pasta grafik) ve özellikler arası korelasyon ısı haritası.
 
-### 🔍 Özellik Seçimi
+###  Özellik Seçimi
 ANOVA F-Skoru tablosu ve bar grafiği; seçilen özellikler mavi, elenenler gri olarak gösterilir.
 
-### 🤖 Model Değerlendirme
+###  Model Değerlendirme
 Tüm modeller için karşılaştırma tablosu (Acc, Precision, Recall, F1, AUC), karışıklık matrisleri ve Permutation Importance kara kutu analizi.
 
-### 📈 ROC & Recall
+###  ROC & Recall
 Eğitim ve test setleri için ROC eğrileri; Recall ve Precision karşılaştırma tablosu.
 
-### 🔮 Tahmin Yap
+###  Tahmin Yap
 Hasta bilgilerini (cp, thalach, exang, oldpeak, ca, chol, thal) girerek seçilen modelle anlık kalp hastalığı riski tahmini ve olasılık grafiği.
 
 
